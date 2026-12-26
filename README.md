@@ -13,31 +13,31 @@
 ## Screenshots
 
 <p align="center">
-  <img src="docs/screenshots/01-popover-limits-dark.png" alt="Limits Popover in Obsidian Dark Acrylic" width="380" />
+  <img src="docs/screenshots/01-popover-limits-dark.png" alt="Limits Popover in Obsidian Dark Acrylic" width="420" />
   <br />
   <sub><strong>01 · Limits Popover (Obsidian Dark Acrylic)</strong>: Real-time 5h and 7d quota bars per account with elapsed-time pace ticks, Gemini model shares, and a separate Claude Code local proxy row.</sub>
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/02-popover-usage-light.png" alt="Usage Popover in Warm Sand Light Acrylic" width="380" />
+  <img src="docs/screenshots/02-popover-usage-light.png" alt="Usage Popover in Warm Sand Light Acrylic" width="420" />
   <br />
   <sub><strong>02 · Usage Popover (Warm Sand Light Acrylic)</strong>: 7-day token spend, smooth trend chart, provider share dots, and top project breakdown with high-contrast dark ink.</sub>
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/05-widgets-showcase.png" alt="Dockable Widget Modes" width="880" />
+  <img src="docs/screenshots/05-widgets-showcase.png" alt="Dockable Widget Modes" width="920" />
   <br />
   <sub><strong>03 · Dockable Widget Modes</strong>: One live widget engine across the Windows 11 taskbar bar (Obsidian Acrylic), curved right-edge notch (Warm Sand Acrylic), and draggable floating capsule.</sub>
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/03-settings-general-light.png" alt="Settings General in Warm Sand Light Acrylic" width="660" />
+  <img src="docs/screenshots/03-settings-general-light.png" alt="Settings General in Warm Sand Light Acrylic" width="720" />
   <br />
   <sub><strong>04 · Settings General (Warm Sand Light Acrylic)</strong>: Unified Window Surface switcher (<code>Acrylic</code> / <code>Mica</code> / <code>Mica Alt</code> / <code>Solid</code>), 5 tint swatches, live 42% transparency slider, and instant search.</sub>
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/04-settings-providers-dark.png" alt="Settings Providers in Obsidian Dark Acrylic" width="660" />
+  <img src="docs/screenshots/04-settings-providers-dark.png" alt="Settings Providers in Obsidian Dark Acrylic" width="720" />
   <br />
   <sub><strong>05 · Settings Providers (Obsidian Dark Acrylic)</strong>: Per-account tabs (<code>AG1</code>, <code>CL1</code>, <code>CX1</code>) with live widget preview, readout mode overrides, and <code>Free</code> / <code>Pro</code> / <code>Ultra</code> tier calibration.</sub>
 </p>

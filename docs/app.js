@@ -34,8 +34,8 @@
     },
     {
       src: "screenshots/05-widgets-showcase.png",
-      width: 1076,
-      height: 496,
+      width: 1196,
+      height: 576,
       alt: "Dockable widget modes: Taskbar Bar, Side-Edge Notch, and Floating Capsule",
       title: "Dockable Widget Modes",
       caption: "One live widget engine across the Windows 11 taskbar bar, curved right-edge notch, and draggable floating ring capsule."
