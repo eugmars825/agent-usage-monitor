@@ -59,7 +59,7 @@
     {
       src: "screenshots/05-widgets-showcase.png",
       width: 1232,
-      height: 478,
+      height: 572,
       layout: "wide",
       alt: "Dockable widget modes: Taskbar Bar, Side-Edge Notch, and Floating Capsule",
       title: "Dockable Widget Modes",
