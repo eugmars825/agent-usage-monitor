@@ -1,0 +1,6 @@
+Pillow>=10.0.0
+psutil>=5.9.0
+pywin32>=306; sys_platform == "win32"
+
+# Optional build dependency for creating AIAgentUsageMonitor.exe via `python build_exe.py`:
+# pyinstaller>=6.0.0

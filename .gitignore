@@ -1,0 +1,29 @@
+# Runtime config, cache, and local user state
+data/
+*.db
+*.sqlite
+*.log
+.env
+.env.*
+
+# Backups and internal workspace notes
+_backup_*/
+.neon-crew/
+anti-slop/
+HANDOFF-CLAUDE.md
+
+# Build artifacts and release binaries
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.spec
+*.exe
+SHA256SUMS.txt
+
+# Local Python environments and tool caches
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
