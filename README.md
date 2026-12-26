@@ -42,6 +42,41 @@
   <sub><strong>05 · Settings Providers (Obsidian Dark Acrylic)</strong>: Per-account tabs (<code>AG1</code>, <code>CL1</code>, <code>CX1</code>) with live widget preview, readout mode overrides, and <code>Free</code> / <code>Pro</code> / <code>Ultra</code> tier calibration.</sub>
 </p>
 
+<details>
+<summary><strong>More views (06-10): Glass tints, Widgets, Alerts, Order &amp; Connect Hub</strong></summary>
+
+<p align="center">
+  <img src="docs/screenshots/06-glass-tints-showcase.png" alt="Midnight Acrylic, Frost Mica 30d Usage, and Emerald Acrylic popovers" width="920" />
+  <br />
+  <sub><strong>06 · Glass Tints &amp; Surfaces (Midnight · Frost · Emerald)</strong>: Live Windows 11 Acrylic and Mica popovers showing automatic contrast adaptation across dark and light tints, including the 30-day usage chart.</sub>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/07-settings-widgets-frost.png" alt="Settings Widgets in Frost Light Acrylic" width="720" />
+  <br />
+  <sub><strong>07 · Settings Widgets (Frost Light Acrylic)</strong>: One-click switch between Taskbar Bar and Side / Bubble, edge dock selector (<code>Right</code>, <code>Left</code>, <code>Top</code>, <code>Floating</code>), style toggle, and widget opacity slider.</sub>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/08-settings-alerts-emerald.png" alt="Settings Alerts in Emerald Dark Acrylic" width="720" />
+  <br />
+  <sub><strong>08 · Settings Alerts (Emerald Dark Acrylic)</strong>: Selectable quota thresholds (<code>50%</code>, <code>70%</code>, <code>80%</code>, <code>90%</code>, <code>95%</code>), reset and weekly pacing notifications, and an instant <code>Send test</code> toast button.</sub>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/09-settings-order-midnight.png" alt="Settings Order and Visibility in Midnight Dark Acrylic" width="720" />
+  <br />
+  <sub><strong>09 · Settings Order &amp; Visibility (Midnight Dark Acrylic)</strong>: Reorder provider rows, pick per-account colors, toggle popup and widget visibility, and hide unconfigured tools.</sub>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/10-connect-hub-obsidian.png" alt="1-Click Connect Hub in Obsidian Dark Acrylic" width="446" />
+  <br />
+  <sub><strong>10 · 1-Click Connect Hub (Obsidian Dark Acrylic)</strong>: Browser PKCE OAuth for Claude Pro/Max, auto-detected Antigravity accounts, local CLI discovery, and collapsible manual calibration.</sub>
+</p>
+
+</details>
+
 ## Highlights
 
 | # | Capability | Details |

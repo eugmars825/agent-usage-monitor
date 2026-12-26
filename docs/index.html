@@ -25,6 +25,7 @@
 
       <nav class="desktop-nav" aria-label="Primary navigation">
         <a href="#showcase">Showcase</a>
+        <a href="#gallery">Gallery</a>
         <a href="#privacy">Privacy</a>
         <a href="#quickstart">Quick Start</a>
         <a href="#faq">FAQ</a>
@@ -44,6 +45,7 @@
 
     <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" hidden>
       <a href="#showcase">Showcase</a>
+      <a href="#gallery">Gallery</a>
       <a href="#privacy">Privacy</a>
       <a href="#quickstart">Quick Start</a>
       <a href="#faq">FAQ</a>
@@ -121,47 +123,32 @@
           </p>
         </div>
 
-        <div class="split-showcase">
-          <div class="feature-list" role="tablist" aria-label="App views" id="featureTabs">
-            <button class="feature-item is-active" type="button" role="tab" aria-selected="true" data-index="0" id="tab-0">
+        <div class="tour-shell">
+          <div class="tour-tabs" role="tablist" aria-label="App views" id="featureTabs">
+            <button class="tour-tab is-active" type="button" role="tab" aria-selected="true" data-index="0" id="tab-0">
               <span class="feat-num">01</span>
-              <span class="feat-text">
-                <span class="feat-name">Limits &amp; Quota Pacing</span>
-                <span class="feat-desc">5h and 7d bars per account, elapsed-time tick, model breakdown, and separate Claude Code proxy totals.</span>
-              </span>
+              <span class="feat-name">Limits &amp; Pacing</span>
             </button>
-            <button class="feature-item" type="button" role="tab" aria-selected="false" data-index="1" id="tab-1">
+            <button class="tour-tab" type="button" role="tab" aria-selected="false" data-index="1" id="tab-1">
               <span class="feat-num">02</span>
-              <span class="feat-text">
-                <span class="feat-name">Light Glass Usage Analytics</span>
-                <span class="feat-desc">Warm Sand Light Acrylic with deep contrast ink, 7-day trend chart, and per-project cost estimates.</span>
-              </span>
+              <span class="feat-name">Usage Analytics</span>
             </button>
-            <button class="feature-item" type="button" role="tab" aria-selected="false" data-index="2" id="tab-2">
+            <button class="tour-tab" type="button" role="tab" aria-selected="false" data-index="2" id="tab-2">
               <span class="feat-num">03</span>
-              <span class="feat-text">
-                <span class="feat-name">Single Sheer-Glass Surface Switch</span>
-                <span class="feat-desc">Switch between Acrylic, Mica, Mica Alt, and Solid with 5 tint presets and a live 20%-100% transparency slider.</span>
-              </span>
+              <span class="feat-name">Glass Surface</span>
             </button>
-            <button class="feature-item" type="button" role="tab" aria-selected="false" data-index="3" id="tab-3">
+            <button class="tour-tab" type="button" role="tab" aria-selected="false" data-index="3" id="tab-3">
               <span class="feat-num">04</span>
-              <span class="feat-text">
-                <span class="feat-name">Multi-Account Provider Setup</span>
-                <span class="feat-desc">Manage AG1, CL1, and CX1 independently with live widget preview, Free/Pro/Ultra tiers, and card visibility toggles.</span>
-              </span>
+              <span class="feat-name">Providers</span>
             </button>
-            <button class="feature-item" type="button" role="tab" aria-selected="false" data-index="4" id="tab-4">
+            <button class="tour-tab" type="button" role="tab" aria-selected="false" data-index="4" id="tab-4">
               <span class="feat-num">05</span>
-              <span class="feat-text">
-                <span class="feat-name">Dockable Widget Modes</span>
-                <span class="feat-desc">Dock horizontally on the taskbar, hug the screen edge as a curved notch, or float as a draggable ring capsule.</span>
-              </span>
+              <span class="feat-name">Widget Modes</span>
             </button>
           </div>
 
-          <div class="showcase-stage">
-            <figure class="stage-figure">
+          <figure class="stage-figure" id="stageFigure" data-layout="split">
+            <div class="stage-media">
               <button class="shot-trigger stage-trigger" type="button" id="stageZoomBtn" data-shot-index="0" aria-label="Open full-size screenshot preview">
                 <img
                   id="stageImg"
@@ -171,19 +158,97 @@
                   height="561"
                 />
               </button>
-              <figcaption class="frosted-overlay">
-                <div class="overlay-meta">
-                  <span class="overlay-label" id="stageCounter">01 / 05</span>
-                  <div class="overlay-controls">
-                    <button class="arrow-btn" type="button" id="prevShot" aria-label="Previous screenshot">←</button>
-                    <button class="arrow-btn" type="button" id="nextShot" aria-label="Next screenshot">→</button>
-                  </div>
+            </div>
+            <figcaption class="frosted-overlay stage-info">
+              <div class="overlay-meta">
+                <span class="overlay-label" id="stageCounter">01 / 05</span>
+                <div class="overlay-controls">
+                  <button class="arrow-btn" type="button" id="prevShot" aria-label="Previous screenshot">←</button>
+                  <button class="arrow-btn" type="button" id="nextShot" aria-label="Next screenshot">→</button>
                 </div>
-                <p class="overlay-title" id="stageTitle">Limits Popover (Obsidian Dark Acrylic)</p>
-                <p class="overlay-desc" id="stageCaption">Real-time 5h and 7d quota bars with elapsed-time pace ticks, Gemini model shares, and a separate Claude Code local proxy row.</p>
-              </figcaption>
-            </figure>
+              </div>
+              <p class="overlay-title" id="stageTitle">Limits Popover (Obsidian Dark Acrylic)</p>
+              <p class="overlay-desc" id="stageCaption">Real-time 5h and 7d quota bars with elapsed-time pace ticks, Gemini model shares, and a separate Claude Code local proxy row.</p>
+              <ul class="stage-highlights" id="stageHighlights">
+                <li>5h and 7d bars per account with elapsed-time tick</li>
+                <li>Gemini model share breakdown under the active card</li>
+                <li>Claude Code local proxy row kept separate from Pro</li>
+              </ul>
+              <div class="stage-cta-row">
+                <button class="btn btn-outline-light btn-sm stage-zoom-cta" id="stageZoomCta" type="button">Inspect full size ↗</button>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-band" id="gallery">
+      <div class="container">
+        <div class="section-head-split">
+          <div>
+            <p class="micro-meta">( SCREENSHOT GALLERY )</p>
+            <h2 class="section-title">More surfaces, tints, and controls.</h2>
           </div>
+          <p class="section-intro">
+            Five additional views beyond the tour above. Click any card to inspect full-size (<code>←</code>, <code>→</code>, <code>Esc</code>).
+          </p>
+        </div>
+
+        <div class="gallery-wide">
+          <figure class="gallery-card">
+            <button class="shot-trigger" type="button" data-shot-index="5" aria-label="Zoom screenshot: Glass Tints and Surfaces">
+              <img src="screenshots/06-glass-tints-showcase.png" alt="Side-by-side popovers in Midnight Acrylic, Frost Mica 30d Usage, and Emerald Acrylic" width="1182" height="666" loading="lazy" />
+            </button>
+            <figcaption class="shot-caption">
+              <span class="cap-tag">06</span>
+              <span><strong>Glass Tints &amp; Surfaces (Midnight · Frost · Emerald)</strong>: Live Windows 11 Acrylic and Mica popovers showing automatic contrast adaptation across dark and light tints, including the 30-day usage chart.</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="gallery-grid-2">
+          <figure class="gallery-card">
+            <button class="shot-trigger" type="button" data-shot-index="6" aria-label="Zoom screenshot: Settings Widgets in Frost Light Acrylic">
+              <img src="screenshots/07-settings-widgets-frost.png" alt="Settings Widgets page in Frost Light Acrylic" width="696" height="686" loading="lazy" />
+            </button>
+            <figcaption class="shot-caption">
+              <span class="cap-tag">07</span>
+              <span><strong>Settings · Widgets (Frost Light Acrylic)</strong>: One-click switch between Taskbar Bar and Side / Bubble, edge dock selector (<code>Right</code>, <code>Left</code>, <code>Top</code>, <code>Floating</code>), style toggle, and widget opacity slider.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <button class="shot-trigger" type="button" data-shot-index="7" aria-label="Zoom screenshot: Settings Alerts in Emerald Dark Acrylic">
+              <img src="screenshots/08-settings-alerts-emerald.png" alt="Settings Alerts page in Emerald Dark Acrylic" width="696" height="686" loading="lazy" />
+            </button>
+            <figcaption class="shot-caption">
+              <span class="cap-tag">08</span>
+              <span><strong>Settings · Alerts (Emerald Dark Acrylic)</strong>: Selectable quota thresholds (<code>50%</code>, <code>70%</code>, <code>80%</code>, <code>90%</code>, <code>95%</code>), reset and weekly pacing notifications, and an instant <code>Send test</code> toast button.</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="gallery-grid-2 gallery-grid-last">
+          <figure class="gallery-card">
+            <button class="shot-trigger" type="button" data-shot-index="8" aria-label="Zoom screenshot: Settings Order and Visibility in Midnight Dark Acrylic">
+              <img src="screenshots/09-settings-order-midnight.png" alt="Settings Order and Visibility page in Midnight Dark Acrylic" width="696" height="686" loading="lazy" />
+            </button>
+            <figcaption class="shot-caption">
+              <span class="cap-tag">09</span>
+              <span><strong>Settings · Order &amp; Visibility (Midnight Dark Acrylic)</strong>: Reorder provider rows, pick per-account colors, toggle popup and widget visibility, and hide unconfigured tools.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <button class="shot-trigger" type="button" data-shot-index="9" aria-label="Zoom screenshot: 1-Click Connect Hub in Obsidian Dark Acrylic">
+              <img src="screenshots/10-connect-hub-obsidian.png" alt="1-Click Connect Hub dialog in Obsidian Dark Acrylic" width="446" height="580" loading="lazy" />
+            </button>
+            <figcaption class="shot-caption">
+              <span class="cap-tag">10</span>
+              <span><strong>1-Click Connect Hub (Obsidian Dark Acrylic)</strong>: Browser PKCE OAuth for Claude Pro/Max, auto-detected Antigravity accounts, local CLI discovery, and collapsible manual calibration.</span>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -357,7 +422,7 @@
   <dialog class="lightbox" id="lightbox" aria-label="Screenshot preview">
     <div class="lightbox-frame">
       <div class="lightbox-top">
-        <span class="overlay-label" id="lbCounter">01 / 05</span>
+        <span class="overlay-label" id="lbCounter">01 / 10</span>
         <div class="lightbox-controls">
           <button class="arrow-btn" type="button" id="lbPrev" aria-label="Previous image">←</button>
           <button class="arrow-btn" type="button" id="lbNext" aria-label="Next image">→</button>
